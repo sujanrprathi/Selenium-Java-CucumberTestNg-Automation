@@ -1,0 +1,17 @@
+{
+  "dev": {
+    "baseUrl": "https://parabank.parasoft.com/parabank/index.htm",
+    "username": "john",
+    "password": "demo"
+  },
+  "qa": {
+    "baseUrl": "https://qa.parabank.com",
+    "username": "qa_user",
+    "password": "qa_pass"
+  },
+  "prod": {
+    "baseUrl": "https://prod.parabank.com",
+    "username": "prod_user",
+    "password": "prod_pass"
+  }
+}
